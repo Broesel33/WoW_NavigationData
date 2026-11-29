@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1447,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="80BA366C2B4E6DA280F113D1FFEB4BF0B758B8C22388BB06428629705877A61B",navFingerprint="012587872EEA50CDB45AFC71010A244F32DEC99D6CE8F2096CA9D8A8BD80E0ED",payloadSha256="2B4A54B68530F10E86C9C412D569118916C5FC2E2363B4DC4C23E0A9BE2BB883"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1447,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="73F5DCAFB06869A247204E42B5A0CA9C3DB1CBC74BF7825E4CDC4C2BD9F0CADC",navFingerprint="012587872EEA50CDB45AFC71010A244F32DEC99D6CE8F2096CA9D8A8BD80E0ED",payloadSha256="C3E4848ABBE45125EC416FC88550BB0E5056CF9501B6A3AF0C25AC825CE79F7C"}
 LogicalTargets.classes = {
 {"creature","npc_or_mob",6118,"Varo'then's Ghost","Varo'thens Geist",a="possible_spawn"},
 {"creature","npc_or_mob",6652,"Master Feardred","Meister Gräuelbart",a="possible_spawn"},
@@ -279,6 +279,12 @@ LogicalTargets.classes = {
 {"herb","herb",657399,"Sungrass","Sonnengras"},
 {"herb","herb",657403,"Golden Sansam","Goldener Sansam"},
 {"gameobject","object",676819,"Abyssal Chest","Abyssische Truhe"},
+{"mob","npc_or_mob",280422,"Blackmaw Champion"},
+{"mob","npc_or_mob",280423,"Blackmaw Thrall"},
+{"mob","npc_or_mob",280424,"Blackmaw Headhunter"},
+{"mob","npc_or_mob",280425,"Blackmaw Berserker"},
+{"mob","npc_or_mob",280426,"Legashi Slayer"},
+{"mob","npc_or_mob",280427,"Legashi Satyr"},
 }
 LogicalTargets.targets = {
 {"creature_2189",1,2832.88,-3947.98,97.088},
@@ -4873,6 +4879,39 @@ LogicalTargets.targets = {
 {"questie_gameobject_657399_16_10",276,2810.12,-5280.06,p=true},
 {"questie_gameobject_657403_16_12",277,4579.19,-6953.94,p=true},
 {"questie_gameobject_676819_16_0",278,3505.65,-6623.83,p=true},
+{"questie_creature_280422_16_0",279,4345.55,-5134.53,p=true},
+{"questie_creature_280422_16_1",279,4312.75,-5215.16,p=true},
+{"questie_creature_280422_16_2",279,4262.37,-5219.21,p=true},
+{"questie_creature_280422_16_3",279,4232.28,-5229.86,p=true},
+{"questie_creature_280422_16_4",279,4285.7,-5232.4,p=true},
+{"questie_creature_280423_16_0",280,4484.86,-5023.48,p=true},
+{"questie_creature_280423_16_1",280,4518.67,-5049.85,p=true},
+{"questie_creature_280423_16_2",280,4557.22,-5082.3,p=true},
+{"questie_creature_280423_16_3",280,4307.34,-5167.49,p=true},
+{"questie_creature_280423_16_4",280,4311.06,-5213.13,p=true},
+{"questie_creature_280423_16_5",280,4181.9,-5235.95,p=true},
+{"questie_creature_280423_16_6",280,4216.72,-5237.97,p=true},
+{"questie_creature_280423_16_7",280,4202.19,-5259.78,p=true},
+{"questie_creature_280423_16_8",280,4186.63,-5279.05,p=true},
+{"questie_creature_280423_16_9",280,4218.75,-5279.56,p=true},
+{"questie_creature_280424_16_0",281,4481.48,-5019.93,p=true},
+{"questie_creature_280424_16_1",281,4527.12,-5039.2,p=true},
+{"questie_creature_280424_16_2",281,4547.07,-5076.72,p=true},
+{"questie_creature_280424_16_3",281,4414.19,-5105.12,p=true},
+{"questie_creature_280424_16_4",281,4346.23,-5127.94,p=true},
+{"questie_creature_280424_16_5",281,4311.74,-5159.38,p=true},
+{"questie_creature_280424_16_6",281,4311.06,-5206.54,p=true},
+{"questie_creature_280425_16_0",282,4523.4,-5042.75,p=true},
+{"questie_creature_280425_16_1",282,4512.58,-5066.07,p=true},
+{"questie_creature_280426_16_0",283,4520.36,-5045.28,p=true},
+{"questie_creature_280426_16_1",283,4498.04,-5081.79,p=true},
+{"questie_creature_280426_16_2",283,4435.83,-5095.48,p=true},
+{"questie_creature_280426_16_3",283,4403.03,-5115.26,p=true},
+{"questie_creature_280426_16_4",283,4309.37,-5163.43,p=true},
+{"questie_creature_280426_16_5",283,4308.36,-5191.32,p=true},
+{"questie_creature_280427_16_0",284,4498.04,-5086.36,p=true},
+{"questie_creature_280427_16_1",284,4435.83,-5095.48,p=true},
+{"questie_creature_280427_16_2",284,4468.63,-5105.63,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1447] = LogicalTargets

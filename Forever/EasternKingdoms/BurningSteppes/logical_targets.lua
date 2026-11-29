@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1428,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="C22864A2A582EEBF0B5E5886B1DE67F32AD725BAE3A1F3F978C047256CE9D8FA",navFingerprint="6A89F27C111D0C07BDBBBB1BD5BF3E50A0BEB24AABE3EAB37A9B13673BE83668",payloadSha256="AFA9161283D99E69096BBE2024E8D932EE4E626B92998389E590AB297C4BEF8D"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1428,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="57F0E34EE440E222E3A7EA1191BD08F86B51B4EFA49CC6832E77EFDBBF82853B",navFingerprint="6A89F27C111D0C07BDBBBB1BD5BF3E50A0BEB24AABE3EAB37A9B13673BE83668",payloadSha256="22D87BC81E38A49B64D8A6C5D59A638C6C23FBE62C7A3786209564274A88C439"}
 LogicalTargets.classes = {
 {"npc","quest_giver",9459,"Cyrus Therepentous"},
 {"npc","quest_giver",9520,"Grark Lorkrub"},
@@ -168,6 +168,7 @@ LogicalTargets.classes = {
 {"gameobject","object",457101,"The Rites of Mak'Gora","Die Riten von Mak'Gora"},
 {"mob","npc_or_mob",257480,"Traveler's Sign","Schild des Reisenden"},
 {"herb","herb",657409,"Black Lotus","Schwarzer Lotus"},
+{"gameobject","object",619030,"Scorched Dwarf","Verbrannter Zwerg"},
 }
 LogicalTargets.targets = {
 {"creature_9",1,-7647.31,-3051.95,131.25},
@@ -1991,6 +1992,7 @@ LogicalTargets.targets = {
 {"questie_gameobject_657409_46_6",167,-7531.96,-2574.26,p=true},
 {"questie_gameobject_657409_46_7",167,-7996.16,-2691.43,p=true},
 {"questie_gameobject_657409_46_8",167,-7792.95,-2707.83,p=true},
+{"questie_gameobject_619030_46_0",168,-7555.58,-2739.47,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1428] = LogicalTargets

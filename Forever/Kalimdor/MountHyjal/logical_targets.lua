@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=2482,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="8FE69F43DD82EE659E7C1CEFB5E573BC141EF1CD11AAB23000DAFF39D058C03C",navFingerprint="41ACAE1C355A01CB91BC6590448932113FEC1121987D4B38B419086B042DB9C3",payloadSha256="E8881216000EFE8A917DE607CCEDE9E1D671C2E9CE03370AFE2B4D600DD080F8"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=2482,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="40F7BD4CF962FE38F70E83C0E2CD5D04FBAD944ACBFFDE4F99B589FEAB04593F",navFingerprint="41ACAE1C355A01CB91BC6590448932113FEC1121987D4B38B419086B042DB9C3",payloadSha256="6869580317F83DD62BF80E7E23954ADB0B451D18D4ED8C838FC5D2DF3529A5FC"}
 LogicalTargets.classes = {
 {"npc","npc_or_mob",40833,"Tiala Whitemane","Tiala Weißmähne"},
 {"npc","npc_or_mob",41861,"Fayran Elthas (Flight Master)","Fayran Elthas (Flugmeister)"},
@@ -241,6 +241,7 @@ LogicalTargets.classes = {
 {"gameobject","object",659742,"Corrupted Tree","Verderbter Baum"},
 {"gameobject","object",660408,"Lonely Lantern","Einsame Laterne"},
 {"gameobject","object",660432,"Corrupted Cat Figurine","Verderbte Katzenstatuette"},
+{"gameobject","object",657411,"Marefoil"},
 }
 LogicalTargets.targets = {
 {"questie_creature_40833_616_0",1,5139.24,-3314.37,l={1646.015,1687.235}},
@@ -5316,6 +5317,18 @@ LogicalTargets.targets = {
 {"questie_gameobject_660432_616_5",240,4514.99,-2572.9,p=true},
 {"questie_gameobject_660432_616_6",240,4495.78,-2599.99,p=true},
 {"questie_gameobject_660432_616_7",240,4390.47,-2601.03,p=true},
+{"questie_gameobject_657411_616_0",241,5170.95,-1720.65,p=true},
+{"questie_gameobject_657411_616_1",241,5043.41,-1740.09,p=true},
+{"questie_gameobject_657411_616_2",241,5222.1,-1740.44,p=true},
+{"questie_gameobject_657411_616_3",241,5024.9,-1794.62,p=true},
+{"questie_gameobject_657411_616_4",241,5111.92,-1817.89,p=true},
+{"questie_gameobject_657411_616_5",241,4542.07,-2339.87,p=true},
+{"questie_gameobject_657411_616_6",241,4612.44,-2389.53,p=true},
+{"questie_gameobject_657411_616_7",241,4339.78,-2513.17,p=true},
+{"questie_gameobject_657411_616_8",241,4412.69,-2599.99,p=true},
+{"questie_gameobject_657411_616_9",241,4454.35,-2665.63,p=true},
+{"questie_gameobject_657411_616_10",241,5541.51,-3058.07,p=true},
+{"questie_gameobject_657411_616_11",241,5575.07,-3075.08,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[2482] = LogicalTargets

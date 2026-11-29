@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1423,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="F0E920FA3D1CA8D65298EEB9132E6880274EF2AF04B9D2598B61225B88C840E7",navFingerprint="A5A0249EAA16D37696EDA16ED2DA401AF1C1748177F11D4C4496D1DB3257CD6F",payloadSha256="B7B3007E589876DA91217E660A5BA38452707180F38D778A0FB16BC5B6DB9208"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1423,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="8C3F8D2119AE602F8D08F819D78D2C1505323F18748643542E90C74C361E571A",navFingerprint="A5A0249EAA16D37696EDA16ED2DA401AF1C1748177F11D4C4496D1DB3257CD6F",payloadSha256="008C5612092F951D60A518CDDA1040791E684FAAB79D89457B0C6EFE9BDD03BA"}
 LogicalTargets.classes = {
 {"npc","spirit_healer",6491,"Spirit Healer","Geistheiler"},
 {"creature","npc_or_mob",10821,"Hed'mush the Rotting","Hed'mush der Faulende",a="possible_spawn"},
@@ -315,6 +315,7 @@ LogicalTargets.classes = {
 {"herb","herb",657405,"Mountain Silversage","Bergsilberweisling"},
 {"herb","herb",657408,"Plaguebloom","Pestblüte"},
 {"herb","herb",657409,"Black Lotus","Schwarzer Lotus"},
+{"npc","npc_or_mob",228935,"Enraged Spirit","Wütender Geist"},
 }
 LogicalTargets.targets = {
 {"creature_9386",1,1989.31,-3650.44,120.369},
@@ -3677,6 +3678,7 @@ LogicalTargets.targets = {
 {"questie_gameobject_657409_139_3",314,2927.13,-4986.78,p=true},
 {"questie_gameobject_657409_139_4",314,2082.61,-5036.69,p=true},
 {"questie_gameobject_657409_139_5",314,1592.41,-5443.66,p=true},
+{"questie_creature_228935_139_0",315,1583.81,-3247.02,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1423] = LogicalTargets

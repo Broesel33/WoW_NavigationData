@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1444,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="7BDE2850FA2B351B70AB0F954A1B898C69D7A96C943E0F6CE82996CB4DEF92EF",navFingerprint="56A27652C2254C394BBAA6F57B7357DF60A2428EB060C5CB5B55199067CF8BD7",payloadSha256="6E505836D1C52506FB357A30C100078515D80CF93DFA218DA7241C70D3914B59"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1444,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="0E2C47A360E329F66D381D035C446B30EF7DF60CE2AD133B8AFB8811299F23FF",navFingerprint="56A27652C2254C394BBAA6F57B7357DF60A2428EB060C5CB5B55199067CF8BD7",payloadSha256="2C342D5BBA18AF45B49BD9A3BBFE8E89C05C5DFC218634F20A3F8942FD703B2B"}
 LogicalTargets.classes = {
 {"creature","npc_or_mob",12418,"Gordok Hyena","Hyäne der Gordok"},
 {"npc",{"quest_giver","vendor"},6576,"Brienna Starglow (Tailoring Supplies)","Brienna Starglow (Schneiderbedarf)"},
@@ -375,6 +375,7 @@ LogicalTargets.classes = {
 {"herb","herb",657399,"Sungrass","Sonnengras"},
 {"gameobject","object",676838,"Shen'dralar Vault"},
 {"gameobject","object",676839,"Star of Elune"},
+{"gameobject","object",442685,"Old Chest"},
 }
 LogicalTargets.targets = {
 {"creature_51361",1,-4385.135,1529.655,150.755},
@@ -4306,6 +4307,7 @@ LogicalTargets.targets = {
 {"questie_gameobject_676838_357_0",373,-5684.13,1382.87,p=true},
 {"questie_gameobject_676838_357_1",373,-5693.4,1375.92,p=true},
 {"questie_gameobject_676839_357_0",374,-5684.6,1377.31,p=true},
+{"questie_gameobject_442685_357_0",375,-4656,-64.82,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1444] = LogicalTargets

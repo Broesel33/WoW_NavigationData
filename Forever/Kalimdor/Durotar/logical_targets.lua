@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="311FEC1001375E203C52C787A86DE7C8F05ABDF0998E1B565F73CD0FA1439D42",navFingerprint="3713F67E7E8FDFB397B376CD03532A04079F1411D583DE3634B8B4799592AC9C",payloadSha256="85013BABAFBD44B40530759526D7538CCB66CE6339FED1E78B59270CCB23D55C"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="918E4F0A0EE1B3611ACAFF4993FD17E842D78D8CE08F3B9560D3B493BC90ECC0",navFingerprint="3713F67E7E8FDFB397B376CD03532A04079F1411D583DE3634B8B4799592AC9C",payloadSha256="BB5949DD0ACC1888666FCCF5E66DE25CD5711BF1E865E066A369E7B317671D50"}
 LogicalTargets.classes = {
 {"mob","npc_or_mob",5893,"Minor Manifestation of Fire","Schwache Feuermanifestation"},
 {"npc","quest_giver",3294,"Ophek"},
@@ -322,6 +322,7 @@ LogicalTargets.classes = {
 {"gameobject","object",612091,"Toxin Study"},
 {"herb","herb",657391,"Fadeleaf","Blassblatt"},
 {"gameobject","object",657455,"Stunted Silverleaf","Verkümmertes Silberblatt"},
+{"gameobject","object",657454,"Wilted Peacebloom","Verwelkte Friedensblume"},
 }
 LogicalTargets.targets = {
 {"creature_170",1,-243.654,-4018.78,188.707},
@@ -4335,6 +4336,29 @@ LogicalTargets.targets = {
 {"questie_gameobject_657455_14_8",321,-564.34,-4318.61,p=true},
 {"questie_gameobject_657455_14_9",321,-648.94,-4426.47,p=true},
 {"questie_gameobject_657455_14_10",321,-643.66,-4500.5,p=true},
+{"questie_gameobject_657454_14_0",322,-374.35,-4024.62,p=true},
+{"questie_gameobject_657454_14_1",322,-554.83,-4066.4,p=true},
+{"questie_gameobject_657454_14_2",322,-624.97,-4104.47,p=true},
+{"questie_gameobject_657454_14_3",322,-317.24,-4106.58,p=true},
+{"questie_gameobject_657454_14_4",322,-388.45,-4106.58,p=true},
+{"questie_gameobject_657454_14_5",322,-439.56,-4121.91,p=true},
+{"questie_gameobject_657454_14_6",322,-762.1,-4154.17,p=true},
+{"questie_gameobject_657454_14_7",322,-772.67,-4203.34,p=true},
+{"questie_gameobject_657454_14_8",322,-455.77,-4234.54,p=true},
+{"questie_gameobject_657454_14_9",322,-415.59,-4254.63,p=true},
+{"questie_gameobject_657454_14_10",322,-746.94,-4271.02,p=true},
+{"questie_gameobject_657454_14_11",322,-400.78,-4273.67,p=true},
+{"questie_gameobject_657454_14_12",322,-490.32,-4287.94,p=true},
+{"questie_gameobject_657454_14_13",322,-673.62,-4296.4,p=true},
+{"questie_gameobject_657454_14_14",322,-224.89,-4302.22,p=true},
+{"questie_gameobject_657454_14_15",322,-475.87,-4321.78,p=true},
+{"questie_gameobject_657454_14_16",322,-292.92,-4330.24,p=true},
+{"questie_gameobject_657454_14_17",322,-695.83,-4360.91,p=true},
+{"questie_gameobject_657454_14_18",322,-627.79,-4365.14,p=true},
+{"questie_gameobject_657454_14_19",322,-250.27,-4367.78,p=true},
+{"questie_gameobject_657454_14_20",322,-503.71,-4378.36,p=true},
+{"questie_gameobject_657454_14_21",322,-418.76,-4406.38,p=true},
+{"questie_gameobject_657454_14_22",322,-260.84,-4420.13,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1] = LogicalTargets

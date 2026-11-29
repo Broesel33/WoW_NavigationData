@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=2548,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="E6386A86D34DF6361DA4B3D170666D9A43451792585D59959E73FC27D9833BA7",navFingerprint="ABE38DCC87844368068050EBFF51E840C1C3C5C61A60C74E6B15DBE70ED9DC65",payloadSha256="6DB939FCA64FB74EB2B6C2DE7D13750A7CEF33186B77B0D203EDA7A5C8DE1BE3"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=2548,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="010CA68C606DC58F92055ADB33E13AE9E5AF48AF51B5CC2DCB345E8C7461CA48",navFingerprint="ABE38DCC87844368068050EBFF51E840C1C3C5C61A60C74E6B15DBE70ED9DC65",payloadSha256="E962D16E8DB3FD2DD99A6924E4DF456C9A40924ECEE51E7FFEC57244F354C95C"}
 LogicalTargets.classes = {
 {"creature","npc_or_mob",5434,"Coral Shark","Korallenhai",a="possible_spawn"},
 {"mob","npc_or_mob",165189,"Cat"},
@@ -340,6 +340,13 @@ LogicalTargets.classes = {
 {"herb","herb",657392,"Khadgar's Whisker","Khadgars Schnurrbart"},
 {"herb","herb",657397,"Goldthorn","Golddorn"},
 {"gameobject","object",668295,"Tremayne Family Blacksmithing Techniques","Schmiedetechniken der Familie Tremayne"},
+{"mob","npc_or_mob",262006,"Twilight Ritual Circle","Twilight-Ritualkreis"},
+{"gameobject","object",629425,"Cannon Ammunition","Kanonenmunition"},
+{"gameobject","object",629426,"Cannon Ammunition","Kanonenmunition"},
+{"gameobject","object",629427,"Cannon Ammunition","Kanonenmunition"},
+{"gameobject","object",630533,"Fresh Wreckage","Frische Trümmer"},
+{"search_area","quest_explore",94556,"Help Jom-Jom reach Bolder'ok"},
+{"search_area","quest_explore",94963,"Help Fuzzle escape Sunnyglade."},
 }
 LogicalTargets.targets = {
 {"creature_170053",1,-9540.26,-4662.27,-48.318},
@@ -4372,6 +4379,24 @@ LogicalTargets.targets = {
 {"questie_gameobject_657397_16591_113",338,-8348.47,-5009.25,p=true},
 {"questie_gameobject_657397_16591_114",338,-8118.9,-5011.67,p=true},
 {"questie_gameobject_668295_16591_0",339,-8080.1,-4167.29,p=true},
+{"questie_creature_262006_16591_0",340,-7978.57,-4276.9,p=true},
+{"questie_creature_262006_16591_1",340,-8057.47,-4180.38,p=true},
+{"questie_creature_262006_16591_2",340,-8155.11,-4169.23,p=true},
+{"questie_creature_262006_16591_3",340,-8131.19,-4204.63,p=true},
+{"questie_creature_262006_16591_4",340,-8094.33,-4073.68,p=true},
+{"questie_creature_262006_16591_5",340,-8097.24,-4112.48,p=true},
+{"questie_creature_262006_16591_6",340,-8137.65,-4088.72,p=true},
+{"questie_creature_262006_16591_7",340,-8148.32,-4111.03,p=true},
+{"questie_creature_262006_16591_8",340,-8072.66,-4251.19,p=true},
+{"questie_creature_262006_16591_9",340,-8012.2,-4206.57,p=true},
+{"questie_creature_262006_16591_10",340,-8081.39,-4227.91,p=true},
+{"questie_creature_262006_16591_11",340,-8061.35,-4327.34,p=true},
+{"questie_gameobject_629425_16591_0",341,-7299.9,-6172.76,p=true},
+{"questie_gameobject_629426_16591_0",342,-7418.88,-6287.22,p=true},
+{"questie_gameobject_629427_16591_0",343,-7738.98,-6298.86,p=true},
+{"questie_gameobject_630533_16591_0",344,-8807.6,-5500.07,p=true},
+{"questie_Quest_94556_16591_0",345,-6946.49,-5023.31,p=true},
+{"questie_Quest_94963_16591_0",346,-8009.94,-3910.24,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[2548] = LogicalTargets

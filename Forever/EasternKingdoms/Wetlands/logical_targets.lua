@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1437,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="CFD5F6BA10E540324084434D8EEBA77E15B9A8225FFBABB0932AC80FF356B975",navFingerprint="A44DCC347D9A425D7F48F7032A29DAFC0EE3040CD71893EC2ACF778445E68C5D",payloadSha256="E0F106A0AE4C43808B85F5D8F9D0885EDC7518C7C63F4AFE46F2D7345CC022DE"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1437,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="C99C7C33EF33855C6590A8FDD3041E81A0D6DB8FCDDF7C5EC5DEF7955576288A",navFingerprint="A44DCC347D9A425D7F48F7032A29DAFC0EE3040CD71893EC2ACF778445E68C5D",payloadSha256="13B9A40158D14C4ED65F4EF97F472F9902D29F5832CAF10DDC5F8FDC0426825F"}
 LogicalTargets.classes = {
 {"npc","quest_giver",620,"Chicken","Huhn",a="possible_spawn"},
 {"npc","npc_or_mob",12998,"Dwarven Farmer","Zwergenbauer"},
@@ -376,6 +376,10 @@ LogicalTargets.classes = {
 {"gameobject","object",672336,"Dragonmaw Armaments","Waffen der Dragonmaw"},
 {"gameobject","object",672337,"Dragonmaw Armaments","Waffen der Dragonmaw"},
 {"gameobject","object",673206,"Stolen Explosives","Gestohlener Sprengstoff"},
+{"mob","npc_or_mob",275095,"Tavern Regular","Tavernenstammgast"},
+{"gameobject","object",678585,"Essene's Waterskin","Essenes Wasserschlauch"},
+{"gameobject","object",678590,"Essene's Spellbook","Essenes Zauberbuch"},
+{"gameobject","object",687845,"Essene's Necklace","Essenes Halskette"},
 }
 LogicalTargets.targets = {
 {"creature_590048",1,-4080.96,-1256.69,146.684},
@@ -4389,6 +4393,10 @@ LogicalTargets.targets = {
 {"questie_gameobject_673206_11_4",375,-2895.14,-2964.29,p=true},
 {"questie_gameobject_673206_11_5",375,-2921.04,-2972.56,p=true},
 {"questie_gameobject_673206_11_6",375,-2938.41,-2972.98,p=true},
+{"questie_creature_275095_11_0",376,-4356.78,-2589.21,p=true},
+{"questie_gameobject_678585_11_0",377,-2370.35,-2503.19,p=true},
+{"questie_gameobject_678590_11_0",378,-2372.55,-2492.03,p=true},
+{"questie_gameobject_687845_11_0",379,-2375.03,-2516.01,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1437] = LogicalTargets
