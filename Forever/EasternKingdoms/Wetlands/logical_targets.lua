@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1437,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="C99C7C33EF33855C6590A8FDD3041E81A0D6DB8FCDDF7C5EC5DEF7955576288A",navFingerprint="A44DCC347D9A425D7F48F7032A29DAFC0EE3040CD71893EC2ACF778445E68C5D",payloadSha256="13B9A40158D14C4ED65F4EF97F472F9902D29F5832CAF10DDC5F8FDC0426825F"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1437,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="F031C821C6782CFC3CD5062220E6C849ABFA478DD1C510ABF0A3682F369FDD7B",navFingerprint="A44DCC347D9A425D7F48F7032A29DAFC0EE3040CD71893EC2ACF778445E68C5D",payloadSha256="77BDF7766DBDB51E50386F2A199CF17648A667B95F6E4678803469BC368D2C8E"}
 LogicalTargets.classes = {
 {"npc","quest_giver",620,"Chicken","Huhn",a="possible_spawn"},
 {"npc","npc_or_mob",12998,"Dwarven Farmer","Zwergenbauer"},
@@ -380,6 +380,8 @@ LogicalTargets.classes = {
 {"gameobject","object",678585,"Essene's Waterskin","Essenes Wasserschlauch"},
 {"gameobject","object",678590,"Essene's Spellbook","Essenes Zauberbuch"},
 {"gameobject","object",687845,"Essene's Necklace","Essenes Halskette"},
+{"mob","npc_or_mob",272610,"Hungry Patron","Hungriger Gast"},
+{"search_area","quest_explore",96449,"Ride the Old Dinghy"},
 }
 LogicalTargets.targets = {
 {"creature_590048",1,-4080.96,-1256.69,146.684},
@@ -4397,6 +4399,8 @@ LogicalTargets.targets = {
 {"questie_gameobject_678585_11_0",377,-2370.35,-2503.19,p=true},
 {"questie_gameobject_678590_11_0",378,-2372.55,-2492.03,p=true},
 {"questie_gameobject_687845_11_0",379,-2375.03,-2516.01,p=true},
+{"questie_creature_272610_11_0",380,-4357.05,-2587.97,p=true},
+{"questie_Quest_96449_11_0",381,-3861.2,-788.65,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1437] = LogicalTargets

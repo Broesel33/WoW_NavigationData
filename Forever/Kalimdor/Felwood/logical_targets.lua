@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1448,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="D929A19F6B78A9E2C91BE8A488B8783C4B2AB9A15CDBE4024F941C30D474E7F3",navFingerprint="FEF598DCE23F2D19D4446CCC785D4695DC0049DD24A0A12EFD1F4AF0E62FF423",payloadSha256="F2E1A955BD97BECB1ED31EC4EFD3B9769281E58A3DC4B64321E7C77DFCA4694C"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1448,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="8652BC84AE65BE5825A3A9CF6BE8ED89F142281B3E8DE1CB54B4783DB0900EAD",navFingerprint="FEF598DCE23F2D19D4446CCC785D4695DC0049DD24A0A12EFD1F4AF0E62FF423",payloadSha256="F4527058CD8B56762CE44FAEF98951F03B758F9938F1A4889D8E721E4E8AF409"}
 LogicalTargets.classes = {
 {"mob","npc_or_mob",14344,"Mongress",a="possible_spawn"},
 {"npc",{"quest_giver","vendor"},11555,"Gorn One Eye","Gorn Einauge"},
@@ -258,6 +258,7 @@ LogicalTargets.classes = {
 {"herb","herb",657462,"Sungrass"},
 {"herb","herb",657463,"Gromsblood"},
 {"herb","herb",657468,"Arthas' Tears"},
+{"search_area","quest_explore",81885,"Complete the Ritual"},
 }
 LogicalTargets.targets = {
 {"creature_140773",1,3914.9,-1063.66,243.252},
@@ -1957,6 +1958,7 @@ LogicalTargets.targets = {
 {"questie_gameobject_657463_361_3",256,4453.07,-650.28,p=true},
 {"questie_gameobject_657463_361_12",256,5518.73,-985.51,p=true},
 {"questie_gameobject_657468_361_8",257,4546.6,-936.06,p=true},
+{"questie_Quest_81885_361_0",258,5138.85,-944.68,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1448] = LogicalTargets

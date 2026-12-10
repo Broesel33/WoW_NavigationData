@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=52,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="7EB2AAD85F9C4686091D60328095542F4FCA0BE1DDE6EF935178CA5704B5EA80",navFingerprint="6028528AA6FAF184E106259649AE81F3E5C686B01E4D1BDEA50A63F8E0AA0B08",payloadSha256="3B2B41944046771CB510A847DE722D6F3D420BE6571DDB47206D1C52B7DB5979"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=52,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="50F8CA814BA3B429BC134F36135D0B2E9BFFBBBC89B2D254F2CF32E347F88556",navFingerprint="6028528AA6FAF184E106259649AE81F3E5C686B01E4D1BDEA50A63F8E0AA0B08",payloadSha256="BE2E7F4053F615459602E3E09FC2C5C63B17B8BF9E556A0A95148BD81F94CF84"}
 LogicalTargets.classes = {
 {"creature","npc_or_mob",596,"Brainwashed Noble","Manipulierter Adliger",a="possible_spawn"},
 {"mob","npc_or_mob",589,"Defias Pillager","Plünderer der Defias",a="possible_spawn"},
@@ -257,6 +257,9 @@ LogicalTargets.classes = {
 {"gameobject","quest_giver",611086,"Connery's Trunk","Connerys Truhe"},
 {"mob","npc_or_mob",277187,"SI:7 Agent"},
 {"mob","npc_or_mob",277188,"SI:7 Agent"},
+{"gameobject","object",653847,"Loose Floorboard","Lose Diele"},
+{"search_area","quest_explore",92753,"Explosives placed"},
+{"search_area","quest_explore",92819,"Detonator used"},
 }
 LogicalTargets.targets = {
 {"creature_90014",1,-11229.19,1476.942,19.184},
@@ -3905,6 +3908,9 @@ LogicalTargets.targets = {
 {"gathermate2_herb_1436_4270555000",227,-10695,1522.17,p=true},
 {"questie_creature_277187_40_0",255,-10335.67,1140.32,p=true},
 {"questie_creature_277188_40_0",256,-10334.73,1141.37,p=true},
+{"questie_gameobject_653847_40_0",257,-10982.7,1498.72,p=true},
+{"questie_Quest_92753_40_0",258,-10546.83,1197.37,p=true},
+{"questie_Quest_92819_40_0",259,-11328.73,1667.07,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[52] = LogicalTargets

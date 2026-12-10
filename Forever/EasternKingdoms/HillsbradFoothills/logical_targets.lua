@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1424,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="15DF2C42924C04F7150DCC5BF50E9269593FCF1F26A39B2389004B19D94DFF7F",navFingerprint="8E3D99A78E5335CA03AC2625E56E13F0CFEBF03DDF04BE1D5931CE1113A27515",payloadSha256="C0010733ECE0E22AAF7EDA3D9FA3AB5AFCB2A06A603D4DE141AF80354483B0F7"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1424,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="9F9F9508D8B5591297A1180F70CF3AB942A5D406053CF7B36E1A1FBB69AD57BC",navFingerprint="8E3D99A78E5335CA03AC2625E56E13F0CFEBF03DDF04BE1D5931CE1113A27515",payloadSha256="BF11BA4EC8149F469F7572D5583046772A06E08084734A6E228746194B180631"}
 LogicalTargets.classes = {
 {"npc",{"quest_giver","vendor"},2698,"George Candarte (Leatherworking Supplies)","George Candarte (Lederverarbeitungsbedarf)"},
 {"mob","npc_or_mob",2356,"Elder Gray Bear","Alter Graubär",a="possible_spawn"},
@@ -347,6 +347,8 @@ LogicalTargets.classes = {
 {"herb","herb",657380,"Silverleaf","Silberblatt"},
 {"herb","herb",657388,"Kingsblood","Königsblut"},
 {"gameobject","object",670348,"Wooden Chair"},
+{"search_area","quest_explore",98059,"Sealed Company Request delivered to Hillsbrad council"},
+{"search_area","quest_explore",98071,"Fallrook Varietal delivered to Dun Garok"},
 }
 LogicalTargets.targets = {
 {"creature_11200",1,-415.486,-1877.95,73.265},
@@ -3076,6 +3078,8 @@ LogicalTargets.targets = {
 {"questie_gameobject_670348_267_1",346,-1315.84,-1238.29,p=true},
 {"questie_gameobject_670348_267_2",346,-1302.61,-1255.25,p=true},
 {"questie_gameobject_670348_267_3",346,-1313.28,-1267.41,p=true},
+{"questie_Quest_98059_267_0",347,-509.44,120.43,p=true},
+{"questie_Quest_98071_267_0",348,-1301.97,-1226.45,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1424] = LogicalTargets

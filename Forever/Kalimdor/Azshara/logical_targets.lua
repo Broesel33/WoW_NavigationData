@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1447,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="73F5DCAFB06869A247204E42B5A0CA9C3DB1CBC74BF7825E4CDC4C2BD9F0CADC",navFingerprint="012587872EEA50CDB45AFC71010A244F32DEC99D6CE8F2096CA9D8A8BD80E0ED",payloadSha256="C3E4848ABBE45125EC416FC88550BB0E5056CF9501B6A3AF0C25AC825CE79F7C"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1447,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="6709CAAFF48718DAA4E89906A822BB0FC5830819030D45654AD020A71E1F3676",navFingerprint="012587872EEA50CDB45AFC71010A244F32DEC99D6CE8F2096CA9D8A8BD80E0ED",payloadSha256="BC471766AFE20056A9AD900CC4AD8E54F369386940C021B3E9C00CFD4F4E7EF9"}
 LogicalTargets.classes = {
 {"creature","npc_or_mob",6118,"Varo'then's Ghost","Varo'thens Geist",a="possible_spawn"},
 {"creature","npc_or_mob",6652,"Master Feardred","Meister Gräuelbart",a="possible_spawn"},
@@ -285,6 +285,7 @@ LogicalTargets.classes = {
 {"mob","npc_or_mob",280425,"Blackmaw Berserker"},
 {"mob","npc_or_mob",280426,"Legashi Slayer"},
 {"mob","npc_or_mob",280427,"Legashi Satyr"},
+{"search_area","quest_explore",86813,"Panacea administered"},
 }
 LogicalTargets.targets = {
 {"creature_2189",1,2832.88,-3947.98,97.088},
@@ -4912,6 +4913,7 @@ LogicalTargets.targets = {
 {"questie_creature_280427_16_0",284,4498.04,-5086.36,p=true},
 {"questie_creature_280427_16_1",284,4435.83,-5095.48,p=true},
 {"questie_creature_280427_16_2",284,4468.63,-5105.63,p=true},
+{"questie_Quest_86813_16_0",285,4587.65,-5573.66,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1447] = LogicalTargets

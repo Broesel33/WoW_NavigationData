@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=2548,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="010CA68C606DC58F92055ADB33E13AE9E5AF48AF51B5CC2DCB345E8C7461CA48",navFingerprint="ABE38DCC87844368068050EBFF51E840C1C3C5C61A60C74E6B15DBE70ED9DC65",payloadSha256="E962D16E8DB3FD2DD99A6924E4DF456C9A40924ECEE51E7FFEC57244F354C95C"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=2548,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="4B3A7780429B2F23475D501EBB20E8CAEE07B86D0810CFEA3D4E44F86549DA20",navFingerprint="ABE38DCC87844368068050EBFF51E840C1C3C5C61A60C74E6B15DBE70ED9DC65",payloadSha256="73947E836C7599874522C7922E38380283D67B2F8353B83F6950EA0A11D3C78A"}
 LogicalTargets.classes = {
 {"creature","npc_or_mob",5434,"Coral Shark","Korallenhai",a="possible_spawn"},
 {"mob","npc_or_mob",165189,"Cat"},
@@ -347,6 +347,10 @@ LogicalTargets.classes = {
 {"gameobject","object",630533,"Fresh Wreckage","Frische Trümmer"},
 {"search_area","quest_explore",94556,"Help Jom-Jom reach Bolder'ok"},
 {"search_area","quest_explore",94963,"Help Fuzzle escape Sunnyglade."},
+{"gameobject","object",621767,"Loamy Soil","Lehmige Erde"},
+{"gameobject","object",642517,"Burned Memorial Candle","Heruntergebrannte Gedenkkerze"},
+{"search_area","quest_explore",94992,"Escort the lost horse to Wheeler's Grange"},
+{"search_area","quest_explore",96085,"Contaminant eliminated"},
 }
 LogicalTargets.targets = {
 {"creature_170053",1,-9540.26,-4662.27,-48.318},
@@ -4397,6 +4401,32 @@ LogicalTargets.targets = {
 {"questie_gameobject_630533_16591_0",344,-8807.6,-5500.07,p=true},
 {"questie_Quest_94556_16591_0",345,-6946.49,-5023.31,p=true},
 {"questie_Quest_94963_16591_0",346,-8009.94,-3910.24,p=true},
+{"questie_gameobject_621767_16591_0",347,-8578.03,-3700.72,p=true},
+{"questie_gameobject_621767_16591_1",347,-8516.6,-3705.57,p=true},
+{"questie_gameobject_621767_16591_2",347,-8587.73,-3710.42,p=true},
+{"questie_gameobject_621767_16591_3",347,-8451.93,-3720.12,p=true},
+{"questie_gameobject_621767_16591_4",347,-8409.9,-3729.82,p=true},
+{"questie_gameobject_621767_16591_5",347,-8513.37,-3744.37,p=true},
+{"questie_gameobject_621767_16591_6",347,-8574.8,-3744.37,p=true},
+{"questie_gameobject_621767_16591_7",347,-8519.83,-3749.22,p=true},
+{"questie_gameobject_621767_16591_8",347,-8371.1,-3754.07,p=true},
+{"questie_gameobject_621767_16591_9",347,-8481.03,-3768.62,p=true},
+{"questie_gameobject_621767_16591_10",347,-8493.97,-3768.62,p=true},
+{"questie_gameobject_621767_16591_11",347,-8400.2,-3783.17,p=true},
+{"questie_gameobject_621767_16591_12",347,-8545.7,-3788.02,p=true},
+{"questie_gameobject_621767_16591_13",347,-8558.63,-3788.02,p=true},
+{"questie_gameobject_621767_16591_14",347,-8426.07,-3807.42,p=true},
+{"questie_gameobject_621767_16591_15",347,-8500.43,-3817.12,p=true},
+{"questie_gameobject_642517_16591_0",348,-9171.35,-4884.12,p=true},
+{"questie_gameobject_642517_16591_1",348,-9179.43,-4893.33,p=true},
+{"questie_gameobject_642517_16591_2",348,-9175.88,-4896.24,p=true},
+{"questie_gameobject_642517_16591_3",348,-9172.97,-4899.64,p=true},
+{"questie_gameobject_642517_16591_4",348,-9170.06,-4903.03,p=true},
+{"questie_gameobject_642517_16591_5",348,-9166.18,-4899.64,p=true},
+{"questie_gameobject_642517_16591_6",348,-9169.73,-4896.24,p=true},
+{"questie_gameobject_642517_16591_7",348,-9172.64,-4893.33,p=true},
+{"questie_Quest_94992_16591_0",349,-8825.38,-4563.05,p=true},
+{"questie_Quest_96085_16591_0",350,-7414.03,-4773.54,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[2548] = LogicalTargets

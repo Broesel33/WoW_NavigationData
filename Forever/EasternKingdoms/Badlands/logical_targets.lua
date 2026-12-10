@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1418,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="ACAD11CACAC2C5FC9CED65C2E7C99F9F320516ACB126EBEE23645367A012C978",navFingerprint="F97B963CDD0E7C2D4217BE224887EE5E09FD0D8F0CDD374FC884D141369A9309",payloadSha256="051A8B6068F866CD16D9032A661C013D024E21B9A619BC1E68ECC60A9E32169C"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1418,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="2119EA9FF272EF20F11E5550BB51AB6664E4F8C9C6CE5FBF3DC45E3B584DF1EE",navFingerprint="F97B963CDD0E7C2D4217BE224887EE5E09FD0D8F0CDD374FC884D141369A9309",payloadSha256="AAE66F577F876B52F811BE29ED347AAB83F047B934830C2E8ACB321F3142FE6B"}
 LogicalTargets.classes = {
 {"mob","npc_or_mob",2719,"Dustbelcher Lord","Lord der Staubspeier",a="possible_spawn"},
 {"npc","quest_giver",2785,"Theldurin the Lost","Theldurin der Verirrte"},
@@ -177,6 +177,9 @@ LogicalTargets.classes = {
 {"herb","herb",657391,"Fadeleaf","Blassblatt"},
 {"gameobject","object",667674,"Campfire"},
 {"gameobject","object",667676,"Pristine Mattock","Makellose Kreuzhacke"},
+{"gameobject","object",413699,"Large Nest","Großes Nest"},
+{"gameobject","object",668003,"Etched Stone","Geätzter Stein"},
+{"gameobject","object",668004,"Etched Stone","Geätzter Stein"},
 }
 LogicalTargets.targets = {
 {"creature_5262",1,-7392.65,-2241.63,235.011},
@@ -1696,6 +1699,9 @@ LogicalTargets.targets = {
 {"questie_gameobject_657391_3_9",174,-7062.52,-3682.11,p=true},
 {"questie_gameobject_667674_3_0",175,-6461.21,-3399.28,p=true},
 {"questie_gameobject_667676_3_0",176,-7023.39,-3304.26,p=true},
+{"questie_gameobject_413699_3_0",177,-7012.94,-2635.62,p=true},
+{"questie_gameobject_668003_3_0",178,-6901,-2868.2,p=true},
+{"questie_gameobject_668004_3_0",179,-6896.03,-2785.12,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1418] = LogicalTargets

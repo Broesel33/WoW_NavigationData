@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1417,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="81EFA99514D317F71DBB37C073EE60BFA3BCADD8E67E224A220AE47C4591FE5D",navFingerprint="CFAF3A859FC9B06F815F5E786447E6A5056E123B4DBAFA275EC47BE0C5DB2CD3",payloadSha256="26C15A85CE027118C1F69A9119D63C8EC356639252D78A6E6B58FC041AEF5EE7"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1417,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="79F58B5124B92342A725ECA6655CA4D93A79503CE9D0A477A5FAAFEE85FA14DE",navFingerprint="CFAF3A859FC9B06F815F5E786447E6A5056E123B4DBAFA275EC47BE0C5DB2CD3",payloadSha256="67D9EA54B556C4C9D8238A94554FAEF360EB9BFE22DBF0DA4E4B534EF511C895"}
 LogicalTargets.classes = {
 {"mob","npc_or_mob",2595,"Daggerspine Raider","Räuber der Säbelflossen",a="possible_spawn"},
 {"mob","npc_or_mob",1418,"Bluegill Raider","Räuber der Blaukiemen",a="possible_spawn"},
@@ -306,6 +306,7 @@ LogicalTargets.classes = {
 {"herb","herb",657391,"Fadeleaf","Blassblatt"},
 {"herb","herb",657392,"Khadgar's Whisker","Khadgars Schnurrbart"},
 {"gameobject","object",667686,"Packaged Tonics","Verpackte Tonika"},
+{"search_area","quest_explore",92872,"Pouch of Tomb Dust thrown into the sea behind Stromgarde"},
 }
 LogicalTargets.targets = {
 {"creature_9421",1,-2207.81,-1707.91,-64.187},
@@ -3754,6 +3755,7 @@ LogicalTargets.targets = {
 {"questie_gameobject_657392_45_3",304,-997.33,-2614.11,p=true},
 {"questie_gameobject_657392_45_7",304,-1770.13,-2880.15,p=true},
 {"questie_gameobject_667686_45_0",305,-1546.21,-3033.51,p=true},
+{"questie_Quest_92872_45_0",306,-1761.01,-1405.95,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1417] = LogicalTargets

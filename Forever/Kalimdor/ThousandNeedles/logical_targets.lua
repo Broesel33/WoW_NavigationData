@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1441,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="A2AF34B71883D24DA5878ECEC2A43E888DBEFDE057F3E73DA66D97CC391C1256",navFingerprint="6E40E107BA3171FE77A6FCE3965CFD73CF5DC861F1416CB2751E11F93CF22773",payloadSha256="D48A581B4D9AC2EA839D08629F1D4C1DAA2DD6CB745D04F0DCCB793C7FEBF622"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1441,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="0530E5A7F45BE0D9027FA9490E2D4FA0F8FD11BFA5D3104122A89874560AD5BA",navFingerprint="6E40E107BA3171FE77A6FCE3965CFD73CF5DC861F1416CB2751E11F93CF22773",payloadSha256="058F63B1523EE51975973BD93208FD80176CA2F4FE38695D89DC644EFFDFD6A4"}
 LogicalTargets.classes = {
 {"mob","npc_or_mob",4158,"Salt Flats Vulture","Salzwüstengeier",a="possible_spawn"},
 {"creature","npc_or_mob",4093,"Galak Wrangler","Zänker der Galak",a="possible_spawn"},
@@ -261,6 +261,7 @@ LogicalTargets.classes = {
 {"gameobject","object",612091,"Toxin Study"},
 {"gameobject","object",654508,"Burning Embers"},
 {"gameobject","object",670338,"Stolen Freewind Supplies","Gestohlene Vorräte vom Freiwindposten"},
+{"npc","npc_or_mob",275062,"Freewind Enforcer"},
 }
 LogicalTargets.targets = {
 {"creature_32583",1,-6040.3,-4084.69,-58.625},
@@ -3014,6 +3015,7 @@ LogicalTargets.targets = {
 {"questie_gameobject_670338_400_12",260,-5420.13,-1650.81,p=true},
 {"questie_gameobject_670338_400_13",260,-5446.53,-1662.69,p=true},
 {"questie_gameobject_670338_400_14",260,-5418.37,-1677.21,p=true},
+{"questie_creature_275062_400_0",261,-5433.92,-2444.57,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1441] = LogicalTargets

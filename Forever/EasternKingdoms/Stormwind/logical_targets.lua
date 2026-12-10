@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=84,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="7891BBAFE24CE979345F971C0EA243A1845AE772099AC4D28033EF4043DE200F",navFingerprint="CF38FAAF52B97C8FB28BEA433D8DAEE31E7C8F459D715F7C9754F937DE518CC8",payloadSha256="40C39A07DE839D43DF98208628610CCB53597DC28B3CF4A4F414BE0F7A891FF3"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=84,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="24EA913BB8B980991DF133B6A0EA50E406B97568B4CF8410FA73C8C2DB521C7A",navFingerprint="CF38FAAF52B97C8FB28BEA433D8DAEE31E7C8F459D715F7C9754F937DE518CC8",payloadSha256="D09BBDC49C45F6339ACA26EA55000505E4006179C9B823E7198148DF5DC637A0"}
 LogicalTargets.classes = {
 {"npc",{"quest_giver","trainer"},376,"High Priestess Laurena (Priest Trainer)","Hohepriesterin Laurena (Priesterlehrerin)"},
 {"npc","quest_giver",656,"Wilder Thistlenettle"},
@@ -516,6 +516,8 @@ LogicalTargets.classes = {
 {"gameobject","object",696505,"Lady Mara Fordragon"},
 {"mob","npc_or_mob",257480,"Traveler's Sign","Schild des Reisenden"},
 {"gameobject","object",696295,"Kurdran Wildhammer"},
+{"mob","npc_or_mob",262727,"Dwarven Tradeskill Signpost","Zwergischer Handwerkswegweiser"},
+{"search_area","quest_explore",99435,"Reginald's March"},
 }
 LogicalTargets.targets = {
 {"creature_1079",1,-8512.4,862.364,109.927},
@@ -1721,6 +1723,8 @@ LogicalTargets.targets = {
 {"questie_gameobject_696505_1519_0",513,-8348.78,521.61,p=true},
 {"questie_creature_257480_1519_0",514,-8458.36,674.51,p=true},
 {"questie_gameobject_696295_1519_0",515,-9008.33,486.16,p=true},
+{"questie_creature_262727_1519_0",516,-8847.9,623.43,p=true},
+{"questie_Quest_99435_1519_0",517,-8452.91,345.08,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[84] = LogicalTargets

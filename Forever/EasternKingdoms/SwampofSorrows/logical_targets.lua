@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1435,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="A206D7FF9406ECA3E67FDA547C8B4CF0C09111CCD3C6A3CE3985514AAD77AA15",navFingerprint="56BC28F55AD6C1773828FC405CD6A1C0FD399D0452E8B59B73A4F2681AFB3E4E",payloadSha256="46AE48C55ABC3D00FACAD6CD38A4D7C0E4F04F29E5D73A3DEFA68BC5B511C783"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1435,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="752C82CD5D7537F410E3EDE6E4F0899D627045FCA229045D73E7B2BEBC276E02",navFingerprint="56BC28F55AD6C1773828FC405CD6A1C0FD399D0452E8B59B73A4F2681AFB3E4E",payloadSha256="ED27E8E1E708ACAC573968C1D7E71D8316037AA51A899CCD0978124D6655B04F"}
 LogicalTargets.classes = {
 {"creature","npc_or_mob",769,"Deathstrike Tarantula","Todesstoßtarantel",a="possible_spawn"},
 {"mob","npc_or_mob",1082,"Sawtooth Crocolisk","Sägezahnkrokilisk",a="possible_spawn"},
@@ -179,6 +179,9 @@ LogicalTargets.classes = {
 {"mining","ore",2047,"Truesilver Deposit","Echtsilberablagerung"},
 {"herb","herb",657397,"Goldthorn","Golddorn"},
 {"herb","herb",657400,"Blindweed","Blindkraut"},
+{"npc","npc_or_mob",255831,"Mangled Corpse","Entstellter Leichnam"},
+{"search_area","quest_explore",93585,"Confront Lorthuna"},
+{"search_area","quest_explore",93679,"Watch Onku's vision with Magtoor"},
 }
 LogicalTargets.targets = {
 {"creature_2689",1,-10674.4,-3613.39,45.504},
@@ -2209,6 +2212,9 @@ LogicalTargets.targets = {
 {"questie_gameobject_657397_8_25",177,-9788.89,-3711.1,p=true},
 {"questie_gameobject_657400_8_19",178,-10149.47,-3411.08,p=true},
 {"questie_gameobject_657400_8_30",178,-10188.15,-3641.37,p=true},
+{"questie_creature_255831_8_0",179,-10450.56,-2910.35,p=true},
+{"questie_Quest_93585_8_0",180,-10102.52,-2819.29,p=true},
+{"questie_Quest_93679_8_0",181,-10102.21,-2789.24,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1435] = LogicalTargets

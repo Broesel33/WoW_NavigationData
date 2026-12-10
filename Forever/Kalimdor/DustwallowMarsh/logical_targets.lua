@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1445,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="CDFD0907108B0941835140AED63312F46C48C16FBEDE74D39E5BE7EC287BD34C",navFingerprint="23053BE1CA3FB8C3B74DEB600410DF8B661EFE1444A8BE0D2D8F917BB877379C",payloadSha256="25AA494C4000D2F90E0556922E7F25BF6395998CBFBDED1814ACA5A5CBF824CC"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1445,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="D560166C5A983850B235BFA8C45D621C6CDCF4C2F269B07E076A2902739E1411",navFingerprint="23053BE1CA3FB8C3B74DEB600410DF8B661EFE1444A8BE0D2D8F917BB877379C",payloadSha256="36E9777CB96C5CE926FDD462BC1298B0AC3B167F9C4E767AE2756FE6DA28FABB"}
 LogicalTargets.classes = {
 {"creature","npc_or_mob",4343,"Drywallow Snapper","Staubsuhlerschnapper",a="possible_spawn"},
 {"npc","quest_giver",4501,"Draz'Zilb"},
@@ -333,6 +333,7 @@ LogicalTargets.classes = {
 {"herb","herb",657397,"Goldthorn","Golddorn"},
 {"gameobject","object",671148,"Shed Dark Dragonscale","Abgeworfene dunkle Drachenschuppe"},
 {"gameobject","object",671644,"Wyrmtail","Drachenwinde"},
+{"search_area","quest_explore",95194,"Find Shaw's Agent in Theramore"},
 }
 LogicalTargets.targets = {
 {"creature_1734",1,-3618.52,-3176.49,29.147},
@@ -2682,6 +2683,7 @@ LogicalTargets.targets = {
 {"questie_gameobject_671644_15_35",332,-4489.98,-3600.52,p=true},
 {"questie_gameobject_671644_15_36",332,-4510.63,-3666.15,p=true},
 {"questie_gameobject_671644_15_37",332,-4549.83,-3699.22,p=true},
+{"questie_Quest_95194_15_0",333,-3624.43,-4458.9,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1445] = LogicalTargets

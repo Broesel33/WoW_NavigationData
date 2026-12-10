@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=18,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="D5BA3149759C05EEA0DE3D9C248F38EEE98536845D9BDA79D726E91502037FC3",navFingerprint="37E114DA9165056F9BC62B9A84DC84F96218890CEF3F140119E9D8489299C1D0",payloadSha256="0AF2DBE233E9418B1401F5334A2BF131ACEEA5771CE51A325F6F9AB48F49BDF6"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=18,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="7953B8106B97B9DAA1B04FAB0D7976D61F77D4A7F80BB973EC75874E3F480CED",navFingerprint="37E114DA9165056F9BC62B9A84DC84F96218890CEF3F140119E9D8489299C1D0",payloadSha256="AC18EE940618DBBB7AAF80693F0DF140B41607ECC0BAD93E164CBAAF55D4B0B1"}
 LogicalTargets.classes = {
 {"creature","npc_or_mob",5435,"Sand Shark","Sandhai",a="possible_spawn"},
 {"creature","npc_or_mob",1765,"Worg",a="possible_spawn"},
@@ -425,6 +425,7 @@ LogicalTargets.classes = {
 {"herb","herb",657382,"Peacebloom","Friedensblume"},
 {"gameobject","object",657455,"Stunted Silverleaf","Verkümmertes Silberblatt"},
 {"gameobject","object",657454,"Wilted Peacebloom","Verwelkte Friedensblume"},
+{"search_area","quest_explore",84213,"Demo the technology"},
 }
 LogicalTargets.targets = {
 {"creature_3514",1,3221.9,1710.47,-49.237},
@@ -5564,6 +5565,7 @@ LogicalTargets.targets = {
 {"questie_gameobject_657454_85_2",424,1720.92,1403.87,p=true},
 {"questie_gameobject_657454_85_3",424,2007.1,1329.31,p=true},
 {"questie_gameobject_657454_85_4",424,1745.92,1307.62,p=true},
+{"questie_Quest_84213_85_0",425,2120.07,599.99,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[18] = LogicalTargets

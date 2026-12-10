@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1443,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="819E12550FA8607CC0C491E4832014FD8BAE5D006E463A09A28277900CE534A0",navFingerprint="366A224DB72AF08BEFFBBF436FAE14B28DCD4DBE3C1D9586D291FA682E31CDED",payloadSha256="EB5DBDB45DC88F2FC5DEA197E602C5B8D2B48F40EE2C4CBBD513752D506037CE"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1443,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="2BA5FA5946BE3496B3E127AEAA7F56865D965D99892FD9FDF389DE5BAC337FC8",navFingerprint="366A224DB72AF08BEFFBBF436FAE14B28DCD4DBE3C1D9586D291FA682E31CDED",payloadSha256="AE28A357FC357FE051EEDAC4B507259CFDB194E08AF7561697F64A0BFB84B838"}
 LogicalTargets.classes = {
 {"npc","quest_giver",13717,"Centaur Pariah","Zentaurenpariah",a="possible_spawn"},
 {"creature","npc_or_mob",4666,"Burning Blade Felsworn","Teufelsanbeter der Burning Blade",a="possible_spawn"},
@@ -345,6 +345,8 @@ LogicalTargets.classes = {
 {"gameobject","object",607123,"Pylon Shard","Pylonsplitter"},
 {"gameobject","object",612091,"Toxin Study"},
 {"gameobject","object",613836,"Burning Keystone","Brennender Schlüsselstein"},
+{"gameobject","object",587339,"Accursed Skull"},
+{"gameobject","object",613843,"Wall of Fire","Feuerwand"},
 }
 LogicalTargets.targets = {
 {"creature_29069",1,-2145.71,1966.42,84.492},
@@ -3305,6 +3307,9 @@ LogicalTargets.targets = {
 {"questie_gameobject_612091_405_2",343,-333.37,2560.43,p=true},
 {"questie_gameobject_612091_405_3",343,105.22,1228.32,p=true},
 {"questie_gameobject_613836_405_0",344,-1975.63,526.52,p=true},
+{"questie_gameobject_587339_405_0",345,-2007.71,2323.5,p=true},
+{"questie_gameobject_613843_405_0",346,-1844.62,614.64,p=true},
+{"questie_gameobject_613843_405_1",346,-1855.11,609.24,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1443] = LogicalTargets

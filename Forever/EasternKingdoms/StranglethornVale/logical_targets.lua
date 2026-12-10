@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1434,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="6A9C2A3AE4F2227AF23BAA35029B2EA0B5749BF140E8B3E753FE371AD9924F15",navFingerprint="3E46F38396FE1E5D64969D305294306530BF242E0260FA24A2D8FB9EEF385EC5",payloadSha256="191329F84A648788D89BC015E141DF64782E04DE191091405982B385B1A56CB9"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=1434,coordinateSpace="world",nativeMapId=0,availability="static",sourceSha256="3396649E96E89D466163B0EDE887BED11B4C70EB971A7C6D6E414FABEC5B90B2",navFingerprint="3E46F38396FE1E5D64969D305294306530BF242E0260FA24A2D8FB9EEF385EC5",payloadSha256="F236EBB48F85E01AA6B204BA8B31447B4EB6E12CC9B189591488E2C675C3A670"}
 LogicalTargets.classes = {
 {"npc","vendor",2843,"Jutak (Blade Trader)","Jutak (Klingentrödlerin)"},
 {"npc","quest_giver",7853,"Scooty (Chief Engineer)","Scooty (Chefingenieur)"},
@@ -481,6 +481,8 @@ LogicalTargets.classes = {
 {"gameobject","object",661518,"Stolen Shipment","Gestohlene Lieferung"},
 {"gameobject","object",665153,"Drum of Crude Oil","Fass mit Rohöl"},
 {"search_area","quest_explore",97331,"Escort Zimmix Sputterspark to safety"},
+{"npc","npc_or_mob",275087,"Steamwheedle Enforcer","Vollstrecker des Steamwheedle-Kartells"},
+{"gameobject","object",639870,"Bloodsail Trunk","Truhe der Blutsegelbukaniere"},
 }
 LogicalTargets.targets = {
 {"creature_1",1,-14467.8,468.374,15.106},
@@ -6054,6 +6056,8 @@ LogicalTargets.targets = {
 {"questie_gameobject_661518_33_18",478,-11671.59,561.71,p=true},
 {"questie_gameobject_665153_33_0",479,-11954.49,-486.09,p=true},
 {"questie_Quest_97331_33_0",480,-11653.72,504.28,p=true},
+{"questie_creature_275087_33_0",481,-12430.54,213.93,p=true},
+{"questie_gameobject_639870_33_0",482,-14189.21,316.03,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[1434] = LogicalTargets

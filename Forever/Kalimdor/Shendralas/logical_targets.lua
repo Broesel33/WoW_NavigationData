@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=2652,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="7146D7BC9C55C2BA288B125BE36ADB0AB047087D29F2EB1E02993AC05F203891",navFingerprint="0E02639258C68469739C13123F2E5E68160FFF38D338DA18E4C99B5F691E1A39",payloadSha256="45F6629602AF292999919B207A6461FF737E4204DC88D3DCC9B40B4AE8BCF8CE"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=2652,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="6AC2831CF80DB4B88BE2A76A4639044CA693C834008A2DEE0E6104D35C748E5B",navFingerprint="0E02639258C68469739C13123F2E5E68160FFF38D338DA18E4C99B5F691E1A39",payloadSha256="9CF68EAC74B33D8620929FA8BAA6680DE7BB4B56E55AFDB435C5D49244B75CBA"}
 LogicalTargets.classes = {
 {"mob","npc_or_mob",11559,"Outcast Necromancer","Ausgestoßener Totenbeschwörer"},
 {"mob","npc_or_mob",11559,"Outcast Necromancer","Ausgestoßener Totenbeschwörer",a="possible_spawn"},
@@ -86,6 +86,9 @@ LogicalTargets.classes = {
 {"gameobject","object",613764,"Spectral Iron Deposit","Spektraleisenvorkommen"},
 {"gameobject","object",616031,"Journal Page","Tagebuchseite"},
 {"gameobject","object",649374,"Vibrant Flower","Farbenprächtige Blume"},
+{"gameobject","object",617854,"Forge","Schmiede"},
+{"gameobject","object",617856,"Blacksmith's Anvil","Schmiedeamboss"},
+{"search_area","quest_explore",93125,"Escort Rokren out of the Outcast Hideaway"},
 }
 LogicalTargets.targets = {
 {"creature_27138",1,-2227.59,1381.18,82.334},
@@ -4303,6 +4306,9 @@ LogicalTargets.targets = {
 {"questie_gameobject_649374_16651_18",85,-2899.99,603.12,p=true},
 {"questie_gameobject_649374_16651_19",85,-2891.11,574.62,p=true},
 {"questie_gameobject_649374_16651_20",85,-2907.1,520.91,p=true},
+{"questie_gameobject_617854_16651_0",86,-2978.98,1166.26,p=true},
+{"questie_gameobject_617856_16651_0",87,-2978.71,1164,p=true},
+{"questie_Quest_93125_16651_0",88,-2550.81,1028.49,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[2652] = LogicalTargets

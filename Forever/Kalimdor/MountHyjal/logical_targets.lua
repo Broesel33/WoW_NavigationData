@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=2482,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="40F7BD4CF962FE38F70E83C0E2CD5D04FBAD944ACBFFDE4F99B589FEAB04593F",navFingerprint="41ACAE1C355A01CB91BC6590448932113FEC1121987D4B38B419086B042DB9C3",payloadSha256="6869580317F83DD62BF80E7E23954ADB0B451D18D4ED8C838FC5D2DF3529A5FC"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=2482,coordinateSpace="world",nativeMapId=1,availability="static",sourceSha256="2C60E99A99D51E6CF163C0B4A07C76B1B6DCDAF38AC7C996FE26085E767B0457",navFingerprint="41ACAE1C355A01CB91BC6590448932113FEC1121987D4B38B419086B042DB9C3",payloadSha256="17816A1D894A75BF964AB7721262041F1916173B79C25A90FE5EC2F3A73869D8"}
 LogicalTargets.classes = {
 {"npc","npc_or_mob",40833,"Tiala Whitemane","Tiala Weißmähne"},
 {"npc","npc_or_mob",41861,"Fayran Elthas (Flight Master)","Fayran Elthas (Flugmeister)"},
@@ -242,6 +242,17 @@ LogicalTargets.classes = {
 {"gameobject","object",660408,"Lonely Lantern","Einsame Laterne"},
 {"gameobject","object",660432,"Corrupted Cat Figurine","Verderbte Katzenstatuette"},
 {"gameobject","object",657411,"Marefoil"},
+{"gameobject","object",654504,"Wild Chicken Egg"},
+{"search_area","quest_explore",92959,"Seed planted in Sunderbark's remains"},
+{"search_area","quest_explore",93383,"Personal Survival Pack safely discharged"},
+{"search_area","quest_explore",93567,"Veteran's story told"},
+{"search_area","quest_explore",95273,"Secrets of the depths discovered"},
+{"search_area","quest_explore",95611,"Remains buried"},
+{"search_area","quest_explore",96302,"Warding Ritual performed"},
+{"search_area","quest_explore",96550,"War Veteran's story told"},
+{"search_area","quest_explore",96558,"Spirits put to rest"},
+{"search_area","quest_explore",96979,"Galvinquam's Drinking Gourd refilled"},
+{"search_area","quest_explore",97010,"Explosive Runeshards detonated"},
 }
 LogicalTargets.targets = {
 {"questie_creature_40833_616_0",1,5139.24,-3314.37,l={1646.015,1687.235}},
@@ -5329,6 +5340,24 @@ LogicalTargets.targets = {
 {"questie_gameobject_657411_616_9",241,4454.35,-2665.63,p=true},
 {"questie_gameobject_657411_616_10",241,5541.51,-3058.07,p=true},
 {"questie_gameobject_657411_616_11",241,5575.07,-3075.08,p=true},
+{"questie_gameobject_654504_616_0",242,5197.56,-1398.36,p=true},
+{"questie_gameobject_654504_616_1",242,5214.69,-1423.71,p=true},
+{"questie_gameobject_654504_616_2",242,5189.69,-1434.82,p=true},
+{"questie_gameobject_654504_616_3",242,5245.24,-1437.26,p=true},
+{"questie_gameobject_654504_616_4",242,5236.22,-1455.66,p=true},
+{"questie_gameobject_654504_616_5",242,5219.09,-1461.91,p=true},
+{"questie_gameobject_654504_616_6",242,5261.45,-1467.82,p=true},
+{"questie_gameobject_654504_616_7",242,5238.07,-1488.65,p=true},
+{"questie_Quest_92959_616_0",243,4588.37,-3125.09,p=true},
+{"questie_Quest_93383_616_0",244,4585.36,-1814.07,p=true},
+{"questie_Quest_93567_616_0",245,5126.74,-1880.05,p=true},
+{"questie_Quest_95273_616_0",246,4899.68,-2039.46,p=true},
+{"questie_Quest_95611_616_0",247,4371.26,-3241.44,p=true},
+{"questie_Quest_96302_616_0",248,5369.31,-3375.84,p=true},
+{"questie_Quest_96550_616_0",249,5223.49,-1237.91,p=true},
+{"questie_Quest_96558_616_0",250,5093.87,-1925.2,p=true},
+{"questie_Quest_96979_616_0",251,5262.84,-2362.79,p=true},
+{"questie_Quest_97010_616_0",252,5532.48,-2767.04,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[2482] = LogicalTargets

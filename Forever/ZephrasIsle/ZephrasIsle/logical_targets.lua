@@ -1,5 +1,5 @@
 -- Logical target catalogue, compact format 2 (TechnicalDocumentation/05). No graph bindings, no provenance.
-local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=2521,coordinateSpace="world",nativeMapId=2991,availability="static",sourceSha256="C1D3EA7F9EFD62220CE56238CD1D0FFA8AACAF7CA28BBA072434248A352CB3F9",navFingerprint="62F5FC33BE3892AA7C7C3A523CD44FFE4367EDFF492F610ACB4EB7B24361098A",payloadSha256="978B533A194DB8146FC92375374FA84CE7E9A8B83C60634E9F0AAF24E3B0AE81"}
+local LogicalTargets = {format=2,schema=1,layer="logical",zoneId=2521,coordinateSpace="world",nativeMapId=2991,availability="static",sourceSha256="B1EBEC210A16CEF66DC35C5A965403DC2B9D2A6A1D97C9D7798C2C16D3324BBD",navFingerprint="62F5FC33BE3892AA7C7C3A523CD44FFE4367EDFF492F610ACB4EB7B24361098A",payloadSha256="7D89184840FF0DFFE87DAD42B294420E34B2B3669ECFBBD56E195C14BB87B8A6"}
 LogicalTargets.classes = {
 {"mob","npc_or_mob",165189,"Cat"},
 {"npc","quest_giver",249363,"Yala Windwatcher","Yala Windwächter"},
@@ -381,6 +381,7 @@ LogicalTargets.classes = {
 {"mining","ore",562111,"Poor Copper Vein","Mageres Kupfervorkommen"},
 {"herb","herb",657380,"Silverleaf","Silberblatt"},
 {"herb","herb",657384,"Mageroyal"},
+{"search_area","quest_explore",92528,"Learn about the cultists' plans"},
 }
 LogicalTargets.targets = {
 {"questie_creature_165189_16593_0",1,3903.45,2056.87,1008.085},
@@ -9087,6 +9088,7 @@ LogicalTargets.targets = {
 {"questie_gameobject_657380_16593_27",379,3514.45,952.71,p=true},
 {"questie_gameobject_657384_16593_0",380,3506.29,1114.58,p=true},
 {"questie_gameobject_657384_16593_3",380,3630.52,860.93,p=true},
+{"questie_Quest_92528_16593_0",381,2956.35,1532.32,p=true},
 }
 WVN7Logical = WVN7Logical or {}
 WVN7Logical[2521] = LogicalTargets
